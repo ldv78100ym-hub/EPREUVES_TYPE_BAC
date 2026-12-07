@@ -1,26 +1,15 @@
 RAPPORT DROITS D'AUTEUR v1
-Derniere execution : 2026-12-07 02:05 UTC
+Derniere execution : 2026-12-07 02:09 UTC
 Bandeau (c) 2026 Yann Merdy : usage educatif libre, commercialisation du code
 et du contenu interdite, textes de loi (CPI). Insertion automatique idempotente.
 
-Fichiers modifies cette execution : 13
-  + BAC_BLANC_TECHNO_01.html
-  + BAC_BLANC_TECHNO_02.html
-  + CONTENU_EPREUVE_ANTICIPEE.html
-  + EXERCICE_1.html
-  + EXERCICE_2.html
-  + EXERCICE_3.html
-  + PROBABILITES_ET_VARIABLES_ALEATOIRES.html
-  + QCM.html
-  + STATISTIQUES_FREQUENCES.html
-  + TYPE_BAC_BLANC_1SLI2D_STL__SUIVI.html
-  + bac_blanc_1ere_sti2d_sujet2_AC__SUIVI.html
-  + bac_blanc_1ere_sti2d_sujet2_SC__SUIVI.html
-  + bac_blanc_1ere_sti2d_sujet3_AC__SUIVI.html
+Fichiers modifies cette execution : 1
+  + BAC_BLANC_TECHNO_03.html
 
-Fichiers deja traites (marqueur present, rien a faire) : 0
+Fichiers deja traites (marqueur present, rien a faire) : 13
 
-Fichiers deja equipes d'un element droits d'auteur (a completer manuellement) : 1
+Fichiers deja equipes d'un element droits d'auteur, completes par le
+bandeau complet (element d'origine conserve) : 1
   ? BAC_BLANC_TECHNO_03.html
 
 Erreurs : 0
